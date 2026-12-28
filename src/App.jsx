@@ -6,6 +6,7 @@ import LiquidEther from "./components/LiquidEther.jsx";
 import TextType from "./components/TextType.jsx";
 import GlassButton from "./components/GlassButton.jsx";
 import CardSwap, { Card } from "./components/CardSwap.jsx";
+import SplitText from "./components/split-text";
 
 function App() {
   return (
