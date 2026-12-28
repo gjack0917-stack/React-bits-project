@@ -1,1 +1,11 @@
 @import "tailwindcss";
+@media (max-width: 768px) {
+  [class*="h-[340px]"] > div {
+    position: absolute !important;
+    inset: 0 !important;
+    translate: none !important;
+    scale: none !important;
+    transform: translate(-27px, 36px) scale(0.9) !important;
+    transform-origin: center !important;
+  }
+}
